@@ -73,13 +73,13 @@
                     display.value =  num1 / parseFloat(display.value);
                     break;
                 case('*'):
-                    display.value = parseFloat(display.value) * num1;
+                    display.value = num1 * parseFloat(display.value);
                     break;
                 case('+'):
-                    display.value = parseFloat(display.value) + num1;
+                    display.value = num1 + parseFloat(display.value);
                     break;
                 case('-'):
-                    display.value = num1 - display.value;
+                    display.value = num1 - parseFloat(display.value);
                     break;
             }
         } catch (error) {
@@ -89,3 +89,4 @@
   </script>
 </body>
 </html>
+
